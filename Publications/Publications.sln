@@ -1,0 +1,26 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Publications", "Publications.csproj", "{80F95BE0-2A24-4E3D-B188-1B245AA3318D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Controllers", "Controllers", "{644F02E6-4B1D-4F94-88A4-FF1F1F623B16}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Models", "Models", "{2077349D-8DD9-4ABA-B325-7B7D598556F4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{80F95BE0-2A24-4E3D-B188-1B245AA3318D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{80F95BE0-2A24-4E3D-B188-1B245AA3318D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{80F95BE0-2A24-4E3D-B188-1B245AA3318D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{80F95BE0-2A24-4E3D-B188-1B245AA3318D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
